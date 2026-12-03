@@ -63,7 +63,7 @@ function PrivacyPolicy() {
           <div>
             <div class="text-center">
               <h1>Privacy Policy</h1>
-                <span>Last Updated May 5, 2023</span>
+                <span>Last Updated December 3, 2026</span>
             </div>
 
            <div aria-label="Privacy Policy Introduction">
@@ -492,6 +492,33 @@ function PrivacyPolicy() {
                     </li>
                     <li>
                       <span> Website Testing</span>
+                    </li>
+                  </ul>
+
+                  <p>
+                    The service providers that handle the information you, or
+                    the company you work for, give us to run our services are:
+                  </p>
+                  <ul>
+                    <li>
+                      <span>Microsoft Azure</span> (United States): hosting our
+                      application, database and files.
+                    </li>
+                    <li>
+                      <span>Google</span>: our business email, and the Gemini
+                      API, which reads the text on images of certification
+                      cards when they are imported.
+                    </li>
+                    <li>
+                      <span>SendGrid</span>: sending email from our platform,
+                      such as expiration reminders.
+                    </li>
+                    <li>
+                      <span>Help Scout</span>: our customer support inbox.
+                    </li>
+                    <li>
+                      <span>Asana</span>: tracking support requests, with the
+                      text of support emails but not their attachments.
                     </li>
                   </ul>
                 </div>
